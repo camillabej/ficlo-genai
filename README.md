@@ -4,6 +4,9 @@
 
 Backend AI untuk website toko buket bunga **by.ficlo**. Sistem menggabungkan **model klasifikasi intent buatan sendiri**, **FAQ resmi toko**, **RAG + Gemini** dari basis pengetahuan toko, fitur **Tanya Rekomendasi**, dan endpoint **analisis sentimen ulasan**. Layanan backend disediakan melalui satu REST API berbasis FastAPI yang digunakan oleh website tim Full-Stack.
 
+**API online:** https://ficlo-chatbot-api-production.up.railway.app/docs
+(Kode yang di-deploy ada di repo [ficlo-chatbot-api](https://github.com/camillabej/ficlo-chatbot-api).)
+
 ## Latar Belakang Masalah
 by.ficlo adalah UMKM florist di Cimanggis, Depok (sejak 2021) yang menjual buket bunga fresh dan artificial, buket wisuda, bloom box, dan hadiah bunga custom. Pelanggan utamanya mahasiswa dan abdi negara yang membeli bunga untuk keperluan pribadi, wisuda, dan hadiah.
 
