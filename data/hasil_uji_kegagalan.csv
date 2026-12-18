@@ -1,0 +1,43 @@
+﻿skenario,keterangan,pertanyaan,jalur,jawaban,detik,hasil,alasan
+Gemini tidak tersedia (server 503),Layanan Gemini sedang gangguan,harga custom buket berapa ya?,"[ROUTING] Eskalasi dengan confidence rendah. Memeriksa melalui RAG. / [RAG] Best Similarity Score: 0.8 / [RAG ERROR] ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded.', 'status': 'UNAVAILABLE'}}","Halo Kak! Untuk pesanan custom, admin akan membantu lewat WhatsApp ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.01,LULUS,
+Gemini tidak tersedia (server 503),Layanan Gemini sedang gangguan,cara merawat bunga segar gimana?,"[ROUTING] Confidence di bawah threshold. Memeriksa relevansi melalui RAG. / [RAG] Best Similarity Score: 0.8 / [RAG ERROR] ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded.', 'status': 'UNAVAILABLE'}}","Maaf Kak, saya sedang mengalami kendala. Silakan hubungi admin by.ficlo melalui WhatsApp agar dapat dibantu lebih lanjut ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.00,LULUS,
+Timeout Gemini,Gemini tidak merespons dalam batas waktu,harga custom buket berapa ya?,[ROUTING] Eskalasi dengan confidence rendah. Memeriksa melalui RAG. / [RAG] Best Similarity Score: 0.8 / [RAG ERROR] TimeoutError: Request to Gemini timed out,"Halo Kak! Untuk pesanan custom, admin akan membantu lewat WhatsApp ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.00,LULUS,
+Timeout Gemini,Gemini tidak merespons dalam batas waktu,cara merawat bunga segar gimana?,[ROUTING] Confidence di bawah threshold. Memeriksa relevansi melalui RAG. / [RAG] Best Similarity Score: 0.8 / [RAG ERROR] TimeoutError: Request to Gemini timed out,"Maaf Kak, saya sedang mengalami kendala. Silakan hubungi admin by.ficlo melalui WhatsApp agar dapat dibantu lebih lanjut ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.00,LULUS,
+Kuota API habis (429),Kuota Gemini habis,harga custom buket berapa ya?,"[ROUTING] Eskalasi dengan confidence rendah. Memeriksa melalui RAG. / [RAG] Best Similarity Score: 0.8 / [RAG ERROR] ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}","Halo Kak! Untuk pesanan custom, admin akan membantu lewat WhatsApp ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.00,LULUS,
+Kuota API habis (429),Kuota Gemini habis,cara merawat bunga segar gimana?,"[ROUTING] Confidence di bawah threshold. Memeriksa relevansi melalui RAG. / [RAG] Best Similarity Score: 0.8 / [RAG ERROR] ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}","Maaf Kak, saya sedang mengalami kendala. Silakan hubungi admin by.ficlo melalui WhatsApp agar dapat dibantu lebih lanjut ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.00,LULUS,
+Jawaban Gemini kosong,Gemini membalas tanpa teks,harga custom buket berapa ya?,[ROUTING] Eskalasi dengan confidence rendah. Memeriksa melalui RAG. / [RAG] Best Similarity Score: 0.8,"Halo Kak! Untuk pesanan custom, admin akan membantu lewat WhatsApp ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.00,LULUS,
+Jawaban Gemini kosong,Gemini membalas tanpa teks,cara merawat bunga segar gimana?,[ROUTING] Confidence di bawah threshold. Memeriksa relevansi melalui RAG. / [RAG] Best Similarity Score: 0.8,"Maaf Kak, saya sedang mengalami kendala. Silakan hubungi admin by.ficlo melalui WhatsApp agar dapat dibantu lebih lanjut ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.00,LULUS,
+Embedding/retrieval gagal,Gemini embedding tidak bisa dihubungi,harga custom buket berapa ya?,[ROUTING] Eskalasi dengan confidence rendah. Memeriksa melalui RAG. / [RAG ERROR] ConnectionError: Gagal membuat embedding,"Halo Kak! Untuk pesanan custom, admin akan membantu lewat WhatsApp ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.00,LULUS,
+Embedding/retrieval gagal,Gemini embedding tidak bisa dihubungi,cara merawat bunga segar gimana?,[ROUTING] Confidence di bawah threshold. Memeriksa relevansi melalui RAG. / [RAG ERROR] ConnectionError: Gagal membuat embedding,"Maaf Kak, saya sedang mengalami kendala. Silakan hubungi admin by.ficlo melalui WhatsApp agar dapat dibantu lebih lanjut ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.00,LULUS,
+Indeks RAG (chroma_db) hilang,Folder chroma_db belum dibangun,harga custom buket berapa ya?,[ROUTING] Eskalasi dengan confidence rendah. Memeriksa melalui RAG. / [RAG ERROR] FileNotFoundError: Collection 'by_ficlo_kb' tidak ditemukan,"Halo Kak! Untuk pesanan custom, admin akan membantu lewat WhatsApp ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.00,LULUS,
+Indeks RAG (chroma_db) hilang,Folder chroma_db belum dibangun,cara merawat bunga segar gimana?,[ROUTING] Confidence di bawah threshold. Memeriksa relevansi melalui RAG. / [RAG ERROR] FileNotFoundError: Collection 'by_ficlo_kb' tidak ditemukan,"Maaf Kak, saya sedang mengalami kendala. Silakan hubungi admin by.ficlo melalui WhatsApp agar dapat dibantu lebih lanjut ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",0.00,LULUS,
+API intent dan Gemini mati,"Server model intent tidak bisa dihubungi, Gemini gangguan",harga custom buket berapa ya?,"[ROUTING] Menggunakan RAG sebagai fallback. / [RAG ERROR] ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded.', 'status': 'UNAVAILABLE'}}","Maaf Kak, saya sedang mengalami kendala. Silakan hubungi admin by.ficlo melalui WhatsApp agar dapat dibantu lebih lanjut ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",2.05,LULUS,
+API intent dan Gemini mati,"Server model intent tidak bisa dihubungi, Gemini gangguan",cara merawat bunga segar gimana?,"[ROUTING] Menggunakan RAG sebagai fallback. / [RAG ERROR] ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded.', 'status': 'UNAVAILABLE'}}","Maaf Kak, saya sedang mengalami kendala. Silakan hubungi admin by.ficlo melalui WhatsApp agar dapat dibantu lebih lanjut ya.
+
+Hubungi admin via WhatsApp: https://wa.me/62895358378840",2.07,LULUS,

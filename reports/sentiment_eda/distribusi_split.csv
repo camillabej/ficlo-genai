@@ -1,0 +1,4 @@
+split,jumlah,persentase
+train,1067,69.92
+test,230,15.07
+validation,229,15.01

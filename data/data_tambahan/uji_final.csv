@@ -1,0 +1,61 @@
+text,intent
+Tanggal 17 Agustus toko tutup nggak?,INT-001
+Biasanya mulai melayani pesan dari jam berapa?,INT-001
+Kalau hari Minggu ada yang jaga toko?,INT-001
+"Selamat sore, boleh tanya?",INT-002
+"Halo kak, ada orang di sana?",INT-002
+"Permisi admin, boleh nanya sebentar",INT-002
+Ada katalog buket bunga mawar putih?,INT-003
+Rentang harga buket paling murah sampai termahal berapa?,INT-003
+Boleh dikirim foto semua pilihan hadiahnya?,INT-003
+Buket peony ini masih bisa dipesan atau sudah kosong?,INT-004
+Barang yang kosong bisa dipesan duluan nggak?,INT-004
+Apakah bunga di katalog selalu ready?,INT-004
+Langkah-langkah memesan buket di web gimana?,INT-005
+"Mau tulis nama penerima di kartu, caranya?",INT-005
+Bisa pilih warna pita sendiri saat order?,INT-005
+Opsi bayar yang tersedia di website apa saja?,INT-006
+Boleh bayar pakai ShopeePay?,INT-006
+Rekening untuk pembayaran yang mana ya?,INT-006
+Apakah pengiriman sampai ke Bandung?,INT-007
+Toko kalian ada di daerah mana?,INT-007
+Pakai jasa antar apa untuk pengirimannya?,INT-007
+Pesanan saya sudah dikirim atau belum ya?,INT-008
+Mau cek status order nomor BF-202612010007,INT-008
+Kapan paket saya tiba?,INT-008
+Buket yang saya terima ada bunga yang patah,INT-009
+Pesanan yang datang tidak seperti di foto,INT-009
+Warna pita yang dikirim salah,INT-009
+"Bunga untuk nanti sore, order sekarang sempat nggak?",INT-010
+Cut off pemesanan hari ini sampai pukul berapa?,INT-010
+"Butuh bunga dalam 5 jam, masih memungkinkan?",INT-010
+Kenapa total bayar ada tambahan angka kecil?,INT-011
+Upload bukti pembayaran lewat mana?,INT-011
+"Sudah transfer, kapan dikonfirmasi admin?",INT-011
+Boleh saya desain sendiri bentuk buketnya lewat web?,INT-012
+Fitur desain buket itu cara pakainya gimana?,INT-012
+Kenapa bunga yang tersedia di fitur rangkai terbatas?,INT-012
+Bingung mau kasih hadiah apa buat sahabat yang lulus,INT-013
+Saya perlu ide kado bunga untuk bos yang naik jabatan,INT-013
+Hadiah untuk guru yang pensiun enaknya apa?,INT-013
+Daftar akun baru di website kalian gimana?,INT-014
+"Lupa kata sandi, bagaimana mengatur ulang?",INT-014
+Kenapa saya tidak bisa login?,INT-014
+Lagi ada potongan harga nggak?,INT-015
+Bisa dapat harga lebih murah kalau beli 5?,INT-015
+Ada kode voucher yang bisa dipakai?,INT-015
+Tolong carikan resep kue brownies,INT-016
+Siapa penemu lampu pijar?,INT-016
+Kamu bisa bantu aku ngerjain PR fisika?,INT-016
+Saya mau jemput pesanan sendiri ke toko,INT-017
+"Kalau diambil langsung, jam berapa tokonya buka?",INT-017
+Apakah bisa diambil oleh kakak saya?,INT-017
+Biaya antar ke Cinere berapa?,INT-018
+Ongkirnya dihitung per jarak ya?,INT-018
+Tarif pengiriman ke wilayah Cibinong berapa?,INT-018
+Saya mau batalin order yang tadi,INT-019
+"Kalau batal, uangnya kembali berapa persen?",INT-019
+Bisa cancel pesanan dan refund?,INT-019
+Minimal berapa hari sebelum acara kalau pesan buket custom?,INT-020
+Pesan 15 buket wisuda butuh waktu berapa lama?,INT-020
+Desain buket dari saya sendiri jadinya berapa hari?,INT-020
