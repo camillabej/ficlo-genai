@@ -404,7 +404,7 @@ File `.env`, virtual environment (`.venv/`), cache Python, dan log berisi percak
 ## 11. Keterbatasan
 
 1. Dataset Model Intent relatif kecil dan sebagian besar dibuat untuk kebutuhan proyek; belum seluruhnya berasal dari log percakapan pelanggan asli. Skor evaluasi merupakan estimasi awal. Rincian tersedia di `docs/MODEL_INTENT.md`.
-2. Model Intent masih dapat salah mengklasifikasikan pertanyaan di luar topik yang mirip dengan pertanyaan toko, termasuk kasus yang confidence-nya tinggi. Perbaikan dapat dilakukan dengan menambah variasi data latih dari log percakapan asli yang sudah dianonimkan.
+2. Model Intent masih dapat salah mengklasifikasikan pertanyaan di luar topik yang mirip dengan pertanyaan toko, termasuk kasus yang confidence-nya tinggi (contoh pada uji chatbot: "lowongan kerja" dan "cuaca"). Perbaikan dapat dilakukan dengan menambah variasi data latih dari log percakapan asli yang sudah dianonimkan.
 3. Sesi rekomendasi disimpan di memori server. Data sesi hilang ketika server dimulai ulang dan pemisahan sesi mengandalkan `session_id` dari website. Untuk beberapa worker/instance, state sesi perlu dipindahkan ke penyimpanan bersama.
 4. Fitur Tanya Rekomendasi menggunakan 13 produk dari data UMKM yang diberikan tim Data Science. Label tema dan momen pada `produk_tag.csv` masih berupa contoh demonstrasi dan perlu diselaraskan dengan pengelompokan final UMKM. Foto produk belum ditampilkan.
 5. Status pesanan belum terhubung ke database pesanan.
