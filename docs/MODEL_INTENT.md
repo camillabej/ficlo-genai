@@ -292,9 +292,9 @@ Urutan melatih ulang model (hanya untuk pembuat model): `python build_data.py` �
 
 ## 11. Keterbatasan
 
-1. Data kecil (12–24 kalimat latih per intent) dan sebagian besar buatan sendiri; tidak ada log chat pelanggan asli. Skor sekitar 0,8–0,9 adalah perkiraan awal.
+1. Data kecil (12–24 kalimat latih per intent) dan sebagian besar disusun tim (DS dan Gen AI); tidak ada log chat pelanggan asli. Skor sekitar 0,8–0,9 adalah perkiraan awal.
 2. TEST_INDEPENDEN dan PROBE disusun sendiri, dan kalimat tambahan ditulis setelah melihat jenis kesalahan, sehingga skornya agak optimis.
-3. Overfitting sedang (TRAIN 1,0 vs TEST sekitar 0,85).
+3. Overfitting sedang (TRAIN 1,0 vs TEST sekitar 0,85). Setelah data ditambah, selisih TRAIN–TEST turun dari 0,229 menjadi 0,152, tetapi angka ini hanya gambaran karena isi TEST ikut berubah. Pada TEST_INDEPENDEN yang isinya tetap sama, macro-F1 naik dari 0,875 menjadi 0,908.
 4. Selisih antar algoritma teratas berada dalam rentang noise.
 5. Klasifikasi tertutup: hanya 20 intent, dan kalimat dengan dua maksud hanya mendapat satu label.
 6. Ambang tidak menangkap kasus salah-yakin; PROBE hanya 12 kalimat.
