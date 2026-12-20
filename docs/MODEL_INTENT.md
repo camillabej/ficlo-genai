@@ -74,6 +74,12 @@ Biarkan terminal tetap terbuka selama chatbot atau web dipakai. Cara memanggil A
 | TEST_INDEPENDEN | 121 (6–7 per intent) | Hanya dilaporkan (kalimat parafrase dengan gaya berbeda) |
 | PROBE_FALLBACK | 12 | Menentukan ambang (pertanyaan toko yang tidak ada di FAQ) |
 
+**Penanganan ketidakseimbangan data.** Jumlah kalimat latih tiap intent tidak sama, yaitu antara 12 sampai 24 kalimat. Perbedaannya tidak terlalu besar, tetapi tetap ditangani dengan cara berikut:
+1. Data dibagi secara stratified, sehingga setiap intent tetap terwakili di data latih dan data uji.
+2. Metrik utama yang dipakai adalah macro-F1, agar setiap intent dinilai sama penting, termasuk intent yang datanya sedikit.
+3. Kalimat augmentasi ditambah dan diperbaiki, termasuk 87 kalimat latih baru yang terutama untuk intent dengan hasil paling lemah (INT-016, INT-006, INT-011, dan INT-009).
+4. Nilai F1 tiap intent dicatat di bagian 7 untuk melihat intent mana yang masih lemah.
+
 **Asal kalimat, dijelaskan apa adanya.** Sekitar 100 kalimat berasal dari variasi pertanyaan di FAQ Excel tim Data Science. **Sebagian besar sisanya (sekitar 78% dari kalimat latih dan TEST) adalah kalimat augmentasi yang kami tulis gabungan dari DS dan AI**, bukan log chat pelanggan asli. TEST_INDEPENDEN dan PROBE juga disusun sendiri. Akibatnya semua skor di bawah adalah **perkiraan awal**, bukan jaminan performa pada pengguna sungguhan.
 
 **Pencegahan kebocoran data.** `build_data.py` membuang kalimat dobel setelah dinormalisasi, membuang dari pool latih setiap kalimat yang sama dengan kalimat uji, dan memeriksa tidak ada kalimat yang sama dengan label berbeda. Pemeriksaan di notebook: tidak ada kalimat TEST/TEST_INDEPENDEN/PROBE yang sama dengan kalimat TRAIN. Kalimat TEST dan TEST_INDEPENDEN tidak dipakai memilih fitur, algoritma, maupun hyperparameter (satu pengecualian dijelaskan di bagian 5).
