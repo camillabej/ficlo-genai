@@ -101,6 +101,8 @@ Versi package mengikuti `requirements.txt`.
 | Gemini | google-genai | Gemini generatif dan embedding |
 | Utilitas | python-dotenv, requests | Environment variable dan HTTP request internal |
 
+Sumber data dijelaskan pada bagian masing-masing: dataset intent di bagian 5. Model Intent, Knowledge Base di bagian 6 (Basis pengetahuan RAG), data produk di bagian 7. Tanya Rekomendasi, dan dataset ulasan di bagian 8. Model Sentimen Ulasan.
+
 ### Environment variables
 
 | Variabel | Default | Fungsi |
