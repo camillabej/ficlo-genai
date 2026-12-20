@@ -95,7 +95,7 @@ Versi package mengikuti `requirements.txt`.
 | Kelompok | Library | Kegunaan |
 |---|---|---|
 | API | FastAPI, Uvicorn, Pydantic | REST API dan validasi request/response |
-| Model Intent | scikit-learn, joblib, NumPy | Klasifikasi intent dan pemuatan model |
+| Model Intent & Sentimen | scikit-learn, joblib, NumPy | Klasifikasi intent dan sentimen, serta pemuatan model |
 | Data/EDA | pandas, openpyxl, matplotlib, seaborn | Pengolahan data dan visualisasi |
 | RAG | ChromaDB | Penyimpanan dan pencarian vector embedding |
 | Gemini | google-genai | Gemini generatif dan embedding |
